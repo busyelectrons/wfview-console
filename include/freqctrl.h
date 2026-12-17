@@ -47,6 +47,14 @@ public:
     void     setUnitsColor(QColor col);
     void     setHighlightColor(QColor col);
     void     setSeparators(QChar group, QChar decimal) { gsep=group; dsep=decimal; m_UpdateAll=true;}
+    // Console layout: swap the digit font (default is the bundled LCD-style face).
+    void     setDisplayFont(const QString& family, int weight)
+    {
+        m_DigitFont = QFont(family, 12, weight);
+        m_UnitsFont = QFont(family, 12, QFont::Normal);
+        m_UpdateAll = true;
+        update();
+    }
 
     qint64 getFrequency() const
     {

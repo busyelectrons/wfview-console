@@ -132,6 +132,11 @@ public:
 
     void displaySettings(int NumDigits, qint64 Minf, qint64 Maxf, int MinStep,FctlUnit unit,std::vector<bandType>* bands = Q_NULLPTR);
     quint8 getDataMode() { return static_cast<quint8>(dataCombo->currentIndex()); }
+    // Console layout: the main panel mirrors these selectors as buttons.
+    QComboBox* modeSelector() { return modeCombo; }
+    QComboBox* dataSelector() { return dataCombo; }
+    QComboBox* filterSelector() { return filterCombo; }
+    QComboBox* filterShapeSelector() { return filterShapeCombo; }
 
     void changeSpan(qint8 val);
     void updateBSR(std::vector<bandType>* bands);

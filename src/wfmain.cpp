@@ -196,6 +196,7 @@ wfmain::wfmain(const QString settingsFile, const QString logFile, bool debugMode
     setupKeyShortcuts();
 
     setupMainUI();
+    setupConsoleLayout();
     connectSettingsWidget();
 
     setSerialDevicesUI();

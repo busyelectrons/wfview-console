@@ -6,6 +6,7 @@
 #define WFMAIN_H
 
 #include <QMainWindow>
+#include <functional>
 #include <QCloseEvent>
 #include <QThread>
 #include <QString>
@@ -762,6 +763,19 @@ private:
     QImage lcdImage;
     connectionStatus_t connStatus = connDisconnected;
     uchar currentReceiver = 0;
+
+    // Console layout (see src/consolelayout.cpp)
+    void setupConsoleLayout();
+    QPushButton* consoleMirrorButton(QAbstractButton* src, const QString& label);
+    QWidget* consoleMirrorChoices(std::function<QComboBox*()> source, int columns, bool emitActivated, QWidget* trailing = Q_NULLPTR);
+    QComboBox* consoleMirrorDropdown(QComboBox* src);
+    void consoleBandPressed(int band);
+    QWidget* consoleHolder = Q_NULLPTR;
+    QTimer* consoleSyncTimer = Q_NULLPTR;
+    QList<std::function<void()>> consoleSyncers;
+    QMap<int, QPushButton*> consoleBandButtons;
+    int consoleLastBand = -1;
+    int consoleLastReg = 1;
     bool isRadioAdmin = true;
 };
 

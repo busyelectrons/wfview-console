@@ -411,7 +411,8 @@ SOURCES += \
     src/tciserver.cpp \
     src/tcpserver.cpp \
     src/usbcontroller.cpp \
-    src/wfmain.cpp
+    src/wfmain.cpp \
+    src/consolelayout.cpp
 
 HEADERS  += \
     src/audio/adpcm/adpcm-lib.h \
