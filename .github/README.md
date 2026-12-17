@@ -1,6 +1,6 @@
 # wfview Console
 
-A rearranged control panel and dark theme for [wfview](https://wfview.org), the open-source remote control and waterfall program for Icom radios. The panel is grouped around a large tuning knob, the way a front panel is: band, mode and receive controls sit within reach, and the waterfall gets most of the window.
+A rearranged control panel and dark theme for [wfview](https://wfview.org), the open-source remote control and waterfall program for Icom radios. The panel is grouped around a large tuning knob. Band, mode and receive controls sit within reach, and the waterfall gets most of the window.
 
 ![wfview Console layout](/console/screenshot.png)
 
