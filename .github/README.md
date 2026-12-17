@@ -82,7 +82,6 @@ WFVIEW_CONF=~/.config/wfview/my-settings.conf bash console/install-console-theme
 
 ## Known issues
 
-- An occasional crash is being investigated.
 - Audio dropouts have been seen on one Wi-Fi setup with no network packet loss. The cause hasn't been pinned down yet.
 - The tuning knobs keep the default light gray look; the theme can't restyle them.
 
@@ -96,6 +95,6 @@ Nearly all of the change is in `src/consolelayout.cpp`, with small hooks in `wfm
 
 wfview is written by the wfview team: [wfview.org](https://wfview.org), source at [github.com/wf-group/wfview](https://github.com/wf-group/wfview). This fork is not affiliated with or supported by the wfview team, so please report problems with this layout here, not to them.
 
-Modified by [YOUR NAME, CALLSIGN], 2026, from wfview 2.22 (commit 0985685): new control panel layout, band stacking register buttons, mode panel, menu bar, enlarged frequency display and the Console theme.
+Modified by Eric Bartlett, NQ8J, 2026, from wfview 2.22 (commit 0985685): new control panel layout, band stacking register buttons, mode panel, menu bar, enlarged frequency display and the Console theme.
 
 Like wfview, this is free software under the GNU General Public License, version 3. See [LICENSE](/LICENSE).
